@@ -26,7 +26,7 @@ Two systems I built are in production today:
 
 ## Open source
 
-- **[poe2-craft-bench](https://github.com/NineSober/poe2-craft-bench)** — a single-file crafting bench for Path of Exile 2: a crafting ledger, a plan round-trip format, and backup & restore. No build, no server; the ledger never leaves the browser.
+- **[poe2-craft-bench](https://github.com/NineSober/poe2-craft-bench)** — a single-file crafting bench for Path of Exile 2: a crafting ledger, a plan round-trip format, and backup & restore. No build, no server; the ledger never leaves the browser. [Live demo](https://ninesober.github.io/poe2-craft-bench/)
 - **[agent-memory-sync](https://github.com/NineSober/agent-memory-sync)** — screened, searchable shared memory for several AI coding agents working on the same projects: session collection, rule-based screening and quarantine, PostgreSQL storage, read-only search over MCP.
 
 ## How I work
