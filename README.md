@@ -18,6 +18,11 @@ Two systems I built are in production today:
 **Arena Breakout Intel** — [aqtwwx.net](https://aqtwwx.net), a game intel platform for *Arena Breakout: Infinite*: interactive maps, a gun-code library, one-page loadout sheets and per-season guides. Updated every season, used by players daily.
 `Vue 3 · Java · Nginx · CDN`
 
+### Latest releases
+
+<!-- releases:start -->
+<!-- releases:end -->
+
 ## Now
 
 - Shipping the next round of the SaaS: portal templates, order flow, platform tooling
