@@ -1,6 +1,6 @@
 <p align="center">
   <samp>
-    <a href="https://www.ninestart.cn">site</a> .
+    <a href="https://aqtwwx.net">aqtwwx.net</a> .
     <a href="#open-source">open source</a> .
     <a href="#contact">contact</a>
   </samp>
@@ -39,5 +39,4 @@ Two systems I built are in production today:
 
 Open to product development cooperation and consulting on full-stack systems and production ops.
 
-- Site: [ninestart.cn](https://www.ninestart.cn)
 - Email: [ninesober099@gmail.com](mailto:ninesober099@gmail.com)
