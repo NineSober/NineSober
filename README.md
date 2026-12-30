@@ -21,14 +21,13 @@ Two systems I built are in production today:
 ## Now
 
 - Shipping the next round of the SaaS: portal templates, order flow, platform tooling
-- Preparing two open-source releases (below)
+- Keeping the two open-source tools below in step with the production systems they came from
 - Running a five-server production setup — monitoring, log rotation, CDN allowlists — mostly automated, all of it my own tooling
 
 ## Open source
 
-- **PoE2 Crafting Bench** — a single-file crafting helper for Path of Exile 2. *(release in preparation)*
-- **Multi-agent memory sync** — screened, searchable shared memory for several AI coding agents working on the same codebase. *(release in preparation)*
-- **AstrBot plugins** — including [SpectreCore](https://github.com/NineSober/astrbot_plugin_SpectreCore), proactive group-chat replies for LLM bots.
+- **[poe2-craft-bench](https://github.com/NineSober/poe2-craft-bench)** — a single-file crafting bench for Path of Exile 2: a crafting ledger, a plan round-trip format, and backup & restore. No build, no server; the ledger never leaves the browser.
+- **[agent-memory-sync](https://github.com/NineSober/agent-memory-sync)** — screened, searchable shared memory for several AI coding agents working on the same projects: session collection, rule-based screening and quarantine, PostgreSQL storage, read-only search over MCP.
 
 ## How I work
 
