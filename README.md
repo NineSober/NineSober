@@ -21,6 +21,8 @@ Two systems I built are in production today:
 ### Latest releases
 
 <!-- releases:start -->
+- [agent-memory-sync v1.0.0](https://github.com/NineSober/agent-memory-sync/releases/tag/v1.0.0) · 30 Dec 2026
+- [poe2-craft-bench v1.0.0](https://github.com/NineSober/poe2-craft-bench/releases/tag/v1.0.0) · 30 Dec 2026
 <!-- releases:end -->
 
 ## Now
